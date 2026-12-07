@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/sous-chefs/grafana-alloy/compare/v1.1.0...v1.1.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **ci:** grant PR title validation access ([1a034b1](https://github.com/sous-chefs/grafana-alloy/commit/1a034b13672dfe6aa082cb5679df9e3fa85969a9))
+
 ## [1.1.0](https://github.com/sous-chefs/grafana-alloy/compare/v1.0.0...v1.1.0) (2026-06-30)
 
 
