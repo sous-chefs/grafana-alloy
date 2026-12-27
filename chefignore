@@ -5,3 +5,4 @@
 Policyfile.lock.json
 spec
 test
+vendor/*
